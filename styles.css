@@ -336,7 +336,7 @@ footer.yr-foot .yr-payrow{margin:14px 0 0}
 /* Round 13: contact-page banner (?sent=1 message sent / ?order=received) */
 .yr-banner{border:2px solid var(--ink);border-radius:var(--r-m);background:#DDF0EA;padding:14px 18px;font-weight:700;max-width:720px;margin:18px 0 0}
 
-/* ButterPotato rare-tier badges (same one-line shape as the template's tier rules) */
+/* The Rare Potato Chips Store rare-tier badges (same one-line shape as the template's tier rules) */
 .yr-badge.extreme,.yr-corner.extreme{background:#8A2A0C}
 .yr-badge.medium,.yr-corner.medium{background:var(--violet)}
 .yr-badge.mild,.yr-corner.mild{background:#C9920E}

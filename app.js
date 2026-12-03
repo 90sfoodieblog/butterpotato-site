@@ -315,7 +315,7 @@
      Same drawer, same plumbing, same hard-won overlay fixes (the
      [hidden] seatbelt plus the transform/visibility closed state, focus
      return, ESC/backdrop close) — what changed is the math and the
-     money: every line carries its ButterPotato price and line total, the
+     money: every line carries its The Rare Potato Chips Store price and line total, the
      drawer totals subtotal + flat shipping (free at $50) + grand
      total, and checkout runs through PayPal's hosted cart-upload
      (authorize-then-capture). Prices ride the search index, so the
@@ -533,7 +533,7 @@
       }
       try {
         var snap = new URLSearchParams();
-        snap.set('_subject', 'New ButterPotato order');
+        snap.set('_subject', 'New The Rare Potato Chips Store order');
         snap.set('note', 'Checkout started \u2014 authorization pending in PayPal');
         snap.set('items', lines.join('\n'));
         snap.set('subtotal', money(sub));
